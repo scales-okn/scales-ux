@@ -14,7 +14,7 @@
     "express-http-proxy": "^1.6.3",
     "express-rate-limit": "^6.0.4",
     "express-request-proxy": "^2.2.2",
-    "handlebars": "^4.7.8",
+    "handlebars": "^4.7.10",
     "helmet": "^5.0.1",
     "hpp": "^0.2.3",
     "json-diff": "^1.0.6",
